@@ -6,7 +6,7 @@ export function configuration(env = process.env) {
     if (!Number.isFinite(value) || value < min || value > max) throw new Error(`Invalid ${name}`);
     return value;
   };
-  const snapshotUrl = env.INFHOME_SNAPSHOT_URL ?? "https://infhome.remirobichet.fr/snapshot.json";
+  const snapshotUrl = env.INFHOME_SNAPSHOT_URL ?? "https://infhome.rems.re/snapshot.json";
   if (new URL(snapshotUrl).protocol !== "https:") throw new Error("Snapshot URL must use HTTPS");
   const port = number("PORT", 8080, 1, 65535);
   if (!Number.isInteger(port)) throw new Error("Invalid PORT");

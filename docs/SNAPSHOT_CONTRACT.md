@@ -4,7 +4,7 @@ Décision du 12 septembre 2026. Référence exécutable : `apps/web/shared/snaps
 
 ## Transport public
 
-`GET https://infhome.remirobichet.fr/snapshot.json` est public et ne nécessite aucun secret de lecture.
+`GET https://infhome.rems.re/snapshot.json` est public et ne nécessite aucun secret de lecture.
 
 - JSON UTF-8, sans mise en forme, corps limité à **4 096 octets**.
 - `Content-Type: application/json; charset=utf-8`.

@@ -103,7 +103,7 @@ Le backoffice est implémenté dans `apps/web` avec Nuxt 4.5.2, Tailwind CSS 4.3
 - Publication explicite des deux formulaires, validation Zod partagée et écriture atomique.
 - Snapshot public, avec sélection automatique des trois prochains événements à chaque lecture.
 - Conflits de publication détectés par révision UUID ; modifications locales conservées en cas d'erreur.
-- Dockerfile et documentation Coolify disponibles. Le domaine prévu est `infhome.remirobichet.fr`.
+- Dockerfile et documentation Coolify disponibles. Le domaine prévu est `infhome.rems.re`.
 
 Les tests unitaires, la vérification des types, le build de production et les parcours Chromium mobiles passent localement. Docker n'est pas disponible dans l'environnement WSL de cette session : le build de l'image et la persistance réelle après redéploiement Coolify restent à valider sur l'environnement cible.
 

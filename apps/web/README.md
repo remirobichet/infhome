@@ -84,7 +84,7 @@ Créer une ressource depuis ce dépôt avec :
 - **Base Directory / contexte de build** : `/` (racine du monorepo).
 - **Dockerfile Location** : `/apps/web/Dockerfile`.
 - **Port interne** : `3000`.
-- **Domaine** : `https://infhome.remirobichet.fr` lorsque le DNS est prêt.
+- **Domaine** : `https://infhome.rems.re` lorsque le DNS est prêt.
 - **Healthcheck** : `GET /health`, port `3000` ; le Dockerfile contient également un healthcheck.
 - **Une seule instance / un seul processus**. Désactiver le déploiement roulant avec chevauchement : deux processus ne doivent pas écrire sur le même fichier simultanément. La sérialisation des écritures et les limites de fréquence sont internes au processus.
 
@@ -98,7 +98,7 @@ Définir comme variables d'exécution, sans les incorporer à l'image :
 NUXT_ADMIN_USERNAME=remi
 NUXT_ADMIN_PASSWORD=choisir-un-mot-de-passe-personnel
 NUXT_SESSION_PASSWORD=remplacer-par-un-secret-aleatoire-de-32-caracteres-minimum
-NUXT_SITE_URL=https://infhome.remirobichet.fr
+NUXT_SITE_URL=https://infhome.rems.re
 NUXT_DATA_DIR=/var/lib/infhome
 ```
 
@@ -119,7 +119,7 @@ L'image exécute Node avec UID/GID `1000:1000`. Un volume Docker nommé neuf rep
 ### Vérification après déploiement
 
 1. Se connecter et publier une liste ainsi qu'un événement.
-2. Vérifier `https://infhome.remirobichet.fr/snapshot.json` sans session.
+2. Vérifier `https://infhome.rems.re/snapshot.json` sans session.
 3. Redéployer, se reconnecter et vérifier que le document complet est conservé.
 4. Sauvegarder régulièrement le volume ou son fichier `snapshot.json` hors du VPS.
 5. Pour restaurer : arrêter l'application, remplacer le fichier dans le volume par une sauvegarde valide avec les bonnes permissions, puis redémarrer.

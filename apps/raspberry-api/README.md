@@ -137,7 +137,7 @@ Variables disponibles :
 ```dotenv
 HOST=0.0.0.0
 PORT=8080
-INFHOME_SNAPSHOT_URL=https://infhome.remirobichet.fr/snapshot.json
+INFHOME_SNAPSHOT_URL=https://infhome.rems.re/snapshot.json
 INFHOME_LATITUDE=43.6045
 INFHOME_LONGITUDE=1.4440
 INFHOME_REFRESH_SECONDS=900
